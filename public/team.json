@@ -1,0 +1,2042 @@
+[
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "04/07/2025, 8:43:52",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "04/07/2025, 9:37:27",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "WA",
+    "Project_name": "WEB APP",
+    "Branch": "main",
+    "Date": "04/07/2025, 10:09:36",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "WA",
+    "Project_name": "WEB APP",
+    "Branch": "dev",
+    "Date": "04/07/2025, 10:10:17",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "04/07/2025, 10:13:48",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "prod",
+    "Date": "04/07/2025, 11:05:25",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "04/07/2025, 11:19:13",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "04/07/2025, 12:46:15",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "production",
+    "Date": "04/07/2025, 12:46:43",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "ARIF01-COPY",
+    "Date": "04/07/2025, 12:48:26",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "ARIF02ORI",
+    "Date": "04/07/2025, 12:48:33",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Development",
+    "Date": "04/07/2025, 12:48:53",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "OCP_Level_Plan",
+    "Date": "04/07/2025, 12:48:55",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Plan_Referral",
+    "Date": "04/07/2025, 12:48:59",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Production",
+    "Date": "04/07/2025, 12:49:05",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare01-api-fajar",
+    "Date": "04/07/2025, 12:49:09",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare01-api-merge",
+    "Date": "04/07/2025, 12:49:14",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev-external-api",
+    "Date": "04/07/2025, 12:49:19",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev-service-rate-api",
+    "Date": "04/07/2025, 12:49:36",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/SOBPlan",
+    "Date": "04/07/2025, 12:49:38",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/copybenefit",
+    "Date": "04/07/2025, 12:49:58",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/copypacakgeplan",
+    "Date": "04/07/2025, 12:50:00",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/fix_SIT_SOB_PLAN",
+    "Date": "04/07/2025, 12:50:05",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/fix_SIT_SOB_PLAN1",
+    "Date": "04/07/2025, 12:50:10",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/upload_sla_benefit_chris",
+    "Date": "04/07/2025, 12:50:15",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "main",
+    "Date": "04/07/2025, 12:50:42",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "releases/Production_2023_10_05",
+    "Date": "04/07/2025, 12:58:39",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "sobplan",
+    "Date": "04/07/2025, 12:58:43",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "test",
+    "Date": "04/07/2025, 13:01:11",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "production",
+    "Date": "04/07/2025, 13:02:35",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "04/07/2025, 14:32:11",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.46",
+    "Date": "04/07/2025, 14:32:42",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "prod",
+    "Date": "04/07/2025, 14:50:51",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "04/07/2025, 16:04:44",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "04/07/2025, 16:46:17",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "04/07/2025, 17:19:43",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "04/07/2025, 17:33:55",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "04/07/2025, 19:08:10",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "prod",
+    "Date": "04/07/2025, 22:22:45",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "prod",
+    "Date": "04/07/2025, 22:27:51",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "prod",
+    "Date": "04/07/2025, 22:35:26",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Deni Triyansyah",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "master",
+    "Date": "04/07/2025, 22:41:43",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Administrator",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "04/07/2025, 23:01:12",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Administrator",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "04/07/2025, 23:13:22",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "master",
+    "Date": "04/07/2025, 23:35:13",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "04/07/2025, 23:40:11",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "irfan apriyanto",
+    "Project_key": "WEB",
+    "Project_name": "webclaim",
+    "Branch": "master",
+    "Date": "04/07/2025, 23:44:04",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Administrator",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "04/07/2025, 23:49:09",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "04/07/2025, 23:52:32",
+    "Only_date": "7/4/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "05/07/2025, 0:05:58",
+    "Only_date": "7/5/2025"
+  },
+  {
+    "User": "Deni Triyansyah",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "05/07/2025, 0:17:46",
+    "Only_date": "7/5/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "05/07/2025, 0:19:28",
+    "Only_date": "7/5/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "05/07/2025, 0:43:56",
+    "Only_date": "7/5/2025"
+  },
+  {
+    "User": "Deni Triyansyah",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "05/07/2025, 4:36:50",
+    "Only_date": "7/5/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "06/07/2025, 19:30:31",
+    "Only_date": "7/6/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "06/07/2025, 20:46:35",
+    "Only_date": "7/6/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "PHAR",
+    "Project_name": "Pharmasi",
+    "Branch": "development",
+    "Date": "06/07/2025, 21:01:44",
+    "Only_date": "7/6/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "PHAR",
+    "Project_name": "Pharmasi",
+    "Branch": "dev",
+    "Date": "06/07/2025, 21:02:46",
+    "Only_date": "7/6/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "06/07/2025, 21:17:33",
+    "Only_date": "7/6/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "06/07/2025, 21:37:59",
+    "Only_date": "7/6/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "07/07/2025, 2:16:22",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "07/07/2025, 3:04:05",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.1.24",
+    "Date": "07/07/2025, 3:04:18",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.2",
+    "Date": "07/07/2025, 3:05:14",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "WA",
+    "Project_name": "WEB APP",
+    "Branch": "dev",
+    "Date": "07/07/2025, 9:14:00",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "07/07/2025, 9:53:14",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "07/07/2025, 9:58:47",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "07/07/2025, 10:00:20",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.3",
+    "Date": "07/07/2025, 10:00:44",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.10",
+    "Date": "07/07/2025, 10:09:45",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 10:33:06",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 10:52:03",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "07/07/2025, 11:05:55",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.2.1",
+    "Date": "07/07/2025, 11:17:58",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 11:20:04",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 11:26:59",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 11:56:31",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Deni Triyansyah",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 12:16:52",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.16",
+    "Date": "07/07/2025, 12:17:52",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "07/07/2025, 14:55:15",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Deni Triyansyah",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 14:56:04",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Deni Triyansyah",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 15:06:43",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.17",
+    "Date": "07/07/2025, 15:08:36",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Yogi Setyawan",
+    "Project_key": "BIT",
+    "Project_name": "Bitrix",
+    "Branch": "master",
+    "Date": "07/07/2025, 15:57:47",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 17:26:40",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "WA",
+    "Project_name": "WEB APP",
+    "Branch": "dev",
+    "Date": "07/07/2025, 17:28:53",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 17:33:00",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "prod.1.1.59",
+    "Date": "07/07/2025, 17:33:19",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "prod.1.1.60",
+    "Date": "07/07/2025, 17:37:46",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Deni Triyansyah",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 17:44:08",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Production",
+    "Date": "07/07/2025, 17:51:55",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "main",
+    "Date": "07/07/2025, 17:51:59",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "update_ui_12182023",
+    "Date": "07/07/2025, 17:52:32",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 17:53:23",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "production",
+    "Date": "07/07/2025, 17:54:01",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "07/07/2025, 17:54:09",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "07/07/2025, 17:54:24",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "fajar_adpas_ui_01",
+    "Date": "07/07/2025, 17:54:30",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.4",
+    "Date": "07/07/2025, 17:54:44",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev-adpas-ui-dam",
+    "Date": "07/07/2025, 18:05:49",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "07/07/2025, 18:11:53",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 18:13:00",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev-adpas-ui-dam",
+    "Date": "07/07/2025, 18:17:35",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "07/07/2025, 18:18:57",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "07/07/2025, 18:40:17",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "07/07/2025, 19:00:43",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "WA",
+    "Project_name": "WEB APP",
+    "Branch": "dev",
+    "Date": "07/07/2025, 19:01:50",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "07/07/2025, 19:13:32",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "WA",
+    "Project_name": "WEB APP",
+    "Branch": "dev",
+    "Date": "07/07/2025, 19:33:30",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "erwin pranata",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "07/07/2025, 21:12:15",
+    "Only_date": "7/7/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "08/07/2025, 0:10:17",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "08/07/2025, 0:32:31",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "08/07/2025, 5:54:35",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "08/07/2025, 8:23:10",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "08/07/2025, 10:01:41",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "08/07/2025, 10:19:24",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.15",
+    "Date": "08/07/2025, 10:20:08",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "dev.1.0.34",
+    "Date": "08/07/2025, 10:37:31",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "08/07/2025, 10:39:09",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "08/07/2025, 10:46:15",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "08/07/2025, 11:08:44",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.5",
+    "Date": "08/07/2025, 11:09:24",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "erwin pranata",
+    "Project_key": "WEB",
+    "Project_name": "webclaim",
+    "Branch": "dev",
+    "Date": "08/07/2025, 12:41:34",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "08/07/2025, 12:56:08",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "08/07/2025, 15:51:46",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.6",
+    "Date": "08/07/2025, 15:52:37",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev-haryanto",
+    "Date": "08/07/2025, 16:10:57",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev-haryanto",
+    "Date": "08/07/2025, 16:12:03",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "muttaqin/maingo-1741707618044",
+    "Date": "08/07/2025, 16:13:13",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev-haryanto",
+    "Date": "08/07/2025, 16:14:59",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "08/07/2025, 16:35:25",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "PHAR",
+    "Project_name": "Pharmasi",
+    "Branch": "dev",
+    "Date": "08/07/2025, 16:35:31",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.7",
+    "Date": "08/07/2025, 16:37:05",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "PHAR",
+    "Project_name": "Pharmasi",
+    "Branch": "development",
+    "Date": "08/07/2025, 16:37:46",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "08/07/2025, 16:40:35",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.8",
+    "Date": "08/07/2025, 16:40:54",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "08/07/2025, 18:04:25",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.9",
+    "Date": "08/07/2025, 18:05:46",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "08/07/2025, 19:07:55",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev.1.0.7",
+    "Date": "08/07/2025, 19:11:42",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Yogi Setyawan",
+    "Project_key": "BIT",
+    "Project_name": "Bitrix",
+    "Branch": "master",
+    "Date": "08/07/2025, 20:43:14",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "irfan apriyanto",
+    "Project_key": "WEB",
+    "Project_name": "webclaim",
+    "Branch": "master",
+    "Date": "08/07/2025, 21:51:15",
+    "Only_date": "7/8/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 9:07:44",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.33",
+    "Date": "09/07/2025, 9:07:55",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 10:00:20",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.10",
+    "Date": "09/07/2025, 10:00:36",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "09/07/2025, 10:15:43",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 11:11:46",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Yogi Setyawan",
+    "Project_key": "BIT",
+    "Project_name": "Bitrix",
+    "Branch": "master",
+    "Date": "09/07/2025, 11:41:23",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Agung Tri Pambudi",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 12:02:05",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "09/07/2025, 12:52:22",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "09/07/2025, 12:54:10",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "production",
+    "Date": "09/07/2025, 12:54:57",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "ARIF140523",
+    "Date": "09/07/2025, 12:59:14",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Arif_02_UI",
+    "Date": "09/07/2025, 12:59:18",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Deposit_Tracking",
+    "Date": "09/07/2025, 12:59:20",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Development",
+    "Date": "09/07/2025, 12:59:25",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Production",
+    "Date": "09/07/2025, 12:59:30",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "activation_deposit",
+    "Date": "09/07/2025, 12:59:34",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_ui_3_diskon",
+    "Date": "09/07/2025, 12:59:57",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_ui_dev",
+    "Date": "09/07/2025, 13:00:00",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_ui_diskon_03142024",
+    "Date": "09/07/2025, 13:00:03",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_ui_fajar",
+    "Date": "09/07/2025, 13:01:00",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_ui_merge",
+    "Date": "09/07/2025, 13:01:04",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_ui_production",
+    "Date": "09/07/2025, 13:01:36",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_update_05302025",
+    "Date": "09/07/2025, 13:01:40",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "arif02_ori",
+    "Date": "09/07/2025, 13:01:42",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "arifO@_ori",
+    "Date": "09/07/2025, 13:02:17",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "claim_entry",
+    "Date": "09/07/2025, 13:02:21",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "fajar_adcare02_ui_diskon",
+    "Date": "09/07/2025, 13:02:26",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "fajar_adcare02_ui_effective_date",
+    "Date": "09/07/2025, 13:02:31",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/ActivePlan",
+    "Date": "09/07/2025, 13:02:35",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/CMT-SOBPLAN",
+    "Date": "09/07/2025, 13:02:40",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/SIT-Finance",
+    "Date": "09/07/2025, 13:02:45",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/SOBSLABenefit-COPY",
+    "Date": "09/07/2025, 13:03:04",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/fix-sit-cmt",
+    "Date": "09/07/2025, 13:03:08",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/modul1-test",
+    "Date": "09/07/2025, 13:03:28",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "fix_adcare02_iis",
+    "Date": "09/07/2025, 13:03:30",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "publish_development",
+    "Date": "09/07/2025, 13:03:57",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "main",
+    "Date": "09/07/2025, 13:04:51",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 13:25:27",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.78",
+    "Date": "09/07/2025, 13:27:54",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Mumud Mahmudin",
+    "Project_key": "PROM",
+    "Project_name": "Promyst",
+    "Branch": "master",
+    "Date": "09/07/2025, 13:44:42",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "09/07/2025, 13:50:31",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 13:54:00",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.11",
+    "Date": "09/07/2025, 13:54:32",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "09/07/2025, 14:14:50",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 14:18:10",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.12",
+    "Date": "09/07/2025, 14:18:36",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Administrator",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 14:27:37",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Administrator",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.0",
+    "Date": "09/07/2025, 14:28:19",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "09/07/2025, 14:42:07",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "09/07/2025, 14:46:40",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "prod.1.0.6",
+    "Date": "09/07/2025, 14:47:11",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 14:55:38",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.13",
+    "Date": "09/07/2025, 14:55:53",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "prod.1.0.6",
+    "Date": "09/07/2025, 15:44:55",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev.1.8.23",
+    "Date": "09/07/2025, 15:44:57",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "09/07/2025, 15:46:57",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev.1.8.24",
+    "Date": "09/07/2025, 15:51:07",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "09/07/2025, 16:17:13",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "09/07/2025, 17:09:02",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 17:10:15",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "09/07/2025, 17:11:58",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev.1.0.8",
+    "Date": "09/07/2025, 17:13:09",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "09/07/2025, 17:23:20",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "09/07/2025, 17:53:30",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "09/07/2025, 18:42:03",
+    "Only_date": "7/9/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "10/07/2025, 9:06:16",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "10/07/2025, 9:29:14",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "10/07/2025, 11:43:59",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.66",
+    "Date": "10/07/2025, 11:44:42",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "erwin pranata",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev.8.0.63",
+    "Date": "10/07/2025, 11:48:41",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "10/07/2025, 11:54:59",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev.1.0.9",
+    "Date": "10/07/2025, 11:57:20",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "10/07/2025, 11:59:13",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev.1.0.35",
+    "Date": "10/07/2025, 11:59:49",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Muhammad Eko Priyatna",
+    "Project_key": "TOOL",
+    "Project_name": "Tools",
+    "Branch": "development",
+    "Date": "10/07/2025, 12:09:59",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "10/07/2025, 12:18:27",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Rodhiyanto",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev.1.0.36",
+    "Date": "10/07/2025, 12:18:41",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev-adpas-ui-dam",
+    "Date": "10/07/2025, 12:55:11",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "10/07/2025, 12:57:56",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev-adpas-ui-dam",
+    "Date": "10/07/2025, 13:00:50",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "10/07/2025, 13:02:48",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "dev-adpas-api-dam",
+    "Date": "10/07/2025, 13:11:17",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Yogi Setyawan",
+    "Project_key": "BIT",
+    "Project_name": "Bitrix",
+    "Branch": "master",
+    "Date": "10/07/2025, 13:12:50",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "development",
+    "Date": "10/07/2025, 13:27:38",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "production",
+    "Date": "10/07/2025, 13:29:19",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Arif_02_API",
+    "Date": "10/07/2025, 13:30:06",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Deposit_Tracking",
+    "Date": "10/07/2025, 13:30:08",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "Development",
+    "Date": "10/07/2025, 13:30:26",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_api_3_diskon",
+    "Date": "10/07/2025, 13:30:30",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_api_backup",
+    "Date": "10/07/2025, 13:30:33",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_api_des_2024",
+    "Date": "10/07/2025, 13:30:55",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_api_fajar",
+    "Date": "10/07/2025, 13:30:59",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_api_fajar_2025",
+    "Date": "10/07/2025, 13:31:44",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_api_merge_test",
+    "Date": "10/07/2025, 13:31:48",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_api_test",
+    "Date": "10/07/2025, 13:31:50",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "adcare02_ui_production",
+    "Date": "10/07/2025, 13:31:56",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "arif02_ori",
+    "Date": "10/07/2025, 13:32:00",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "arif140523",
+    "Date": "10/07/2025, 13:32:04",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "benefit_filter",
+    "Date": "10/07/2025, 13:32:25",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/CMT-SOBSLABenefit",
+    "Date": "10/07/2025, 13:32:29",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/SIT-Finance",
+    "Date": "10/07/2025, 13:32:31",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/SOBSLABENEFIT",
+    "Date": "10/07/2025, 13:32:37",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/encrowmutation",
+    "Date": "10/07/2025, 13:32:56",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "features/fix-sit-cmt",
+    "Date": "10/07/2025, 13:33:00",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "main",
+    "Date": "10/07/2025, 13:33:18",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "publish_development",
+    "Date": "10/07/2025, 13:33:22",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Fajar Sidik",
+    "Project_key": "MC",
+    "Project_name": "Manage Care",
+    "Branch": "production_2025",
+    "Date": "10/07/2025, 13:33:44",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "10/07/2025, 13:42:40",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Haryanto",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev.1.0.16",
+    "Date": "10/07/2025, 13:42:56",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "irfan apriyanto",
+    "Project_key": "PROM",
+    "Project_name": "Promyst",
+    "Branch": "dev",
+    "Date": "10/07/2025, 17:09:07",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Harrisudin Lubis",
+    "Project_key": "CORMED",
+    "Project_name": "Admedika API",
+    "Branch": "dev",
+    "Date": "10/07/2025, 17:11:39",
+    "Only_date": "7/10/2025"
+  },
+  {
+    "User": "Muttaqin",
+    "Project_key": "AC",
+    "Project_name": "AdMedika Care",
+    "Branch": "dev",
+    "Date": "10/07/2025, 23:16:32",
+    "Only_date": "7/10/2025"
+  }
+]

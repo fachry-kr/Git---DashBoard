@@ -1,0 +1,20 @@
+body {
+  background-color: #f5f6fa;
+  font-family: "Inter", sans-serif;
+}
+
+footer {
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+body {
+  background-color: #f5f6fa;
+  font-family: "Inter", sans-serif;
+}
+
+input.form-control {
+  border-radius: 0.5rem;
+}
+

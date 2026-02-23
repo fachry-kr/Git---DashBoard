@@ -1,0 +1,176 @@
+/* =======================================================
+   CALENDAR TABLE - ENTERPRISE STYLE
+   Horizontal Scroll + Sticky Column Fix
+======================================================= */
+
+/* ============================= */
+/* WRAPPER SCROLL */
+/* ============================= */
+
+.calendar-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  position: relative;
+  scrollbar-width: thin;
+}
+
+/* Optional: better scrollbar (Chrome) */
+.calendar-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+
+.calendar-wrapper::-webkit-scrollbar-thumb {
+  background: #cfd4da;
+  border-radius: 10px;
+}
+
+.calendar-wrapper::-webkit-scrollbar-track {
+  background: #f8f9fa;
+}
+
+
+/* ============================= */
+/* TABLE BASE */
+/* ============================= */
+
+.calendar-table {
+  min-width: max-content;   /* Important for horizontal scroll */
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+  font-size: 14px;
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+.calendar-table thead th {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  z-index: 4;
+  border-bottom: 1px solid #dee2e6;
+  padding: 10px 8px;
+}
+
+
+/* ============================= */
+/* STICKY LEFT COLUMN */
+/* ============================= */
+
+.sticky-col {
+  position: sticky;
+  left: 0;
+  background: #ffffff;
+  z-index: 5;
+  border-right: 1px solid #dee2e6;
+}
+
+/* subtle shadow separator */
+.sticky-col::after {
+  content: "";
+  position: absolute;
+  right: -6px;
+  top: 0;
+  height: 100%;
+  width: 6px;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.08), transparent);
+  pointer-events: none;
+}
+
+/* fixed width for first column */
+.project-col {
+  min-width: 280px;
+  max-width: 280px;
+  padding: 10px 12px;
+  font-weight: 600;
+}
+
+
+/* ============================= */
+/* DATE COLUMNS */
+/* ============================= */
+
+.date-col {
+  min-width: 45px;
+  text-align: center;
+  background: #f8f9fa;
+  font-weight: 500;
+  padding: 8px 4px;
+}
+
+/* weekend highlight */
+.weekend {
+  background: #fff1f1 !important;
+  color: #dc3545;
+  font-weight: 600;
+}
+
+
+/* ============================= */
+/* BODY CELLS */
+/* ============================= */
+
+.calendar-table tbody td {
+  border-bottom: 1px solid #f1f3f5;
+}
+
+/* calendar cell */
+.calendar-cell {
+  min-width: 45px;
+  text-align: center;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+  padding: 8px 4px;
+}
+
+/* hover effect */
+.calendar-cell:hover {
+  background: #f1f3f5;
+}
+
+/* active state */
+.calendar-cell.active {
+  background: linear-gradient(135deg, #28a745, #20c997);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* small click animation */
+.calendar-cell:active {
+  transform: scale(0.95);
+}
+
+
+/* ============================= */
+/* ROW STYLING */
+/* ============================= */
+
+.calendar-table tbody tr:nth-child(even) {
+  background: #fcfcfc;
+}
+
+.calendar-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+
+/* ============================= */
+/* RESPONSIVE IMPROVEMENT */
+/* ============================= */
+
+@media (max-width: 768px) {
+  .project-col {
+    min-width: 200px;
+    max-width: 200px;
+  }
+
+  .date-col,
+  .calendar-cell {
+    min-width: 38px;
+    font-size: 12px;
+  }
+}
